@@ -1,0 +1,38 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_8252_218989" fill="white">
+<rect x="1" y="1" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="1" y="1" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-1-inside-1_8252_218989)"/>
+<mask id="path-2-inside-2_8252_218989" fill="white">
+<rect x="7.25" y="1" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="7.25" y="1" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-2-inside-2_8252_218989)"/>
+<mask id="path-3-inside-3_8252_218989" fill="white">
+<rect x="13.5" y="1" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="13.5" y="1" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-3-inside-3_8252_218989)"/>
+<mask id="path-4-inside-4_8252_218989" fill="white">
+<rect x="1" y="7.25" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="1" y="7.25" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-4-inside-4_8252_218989)"/>
+<mask id="path-5-inside-5_8252_218989" fill="white">
+<rect x="7.25" y="7.25" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="7.25" y="7.25" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-5-inside-5_8252_218989)"/>
+<mask id="path-6-inside-6_8252_218989" fill="white">
+<rect x="13.5" y="7.25" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="13.5" y="7.25" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-6-inside-6_8252_218989)"/>
+<mask id="path-7-inside-7_8252_218989" fill="white">
+<rect x="1" y="13.5" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="1" y="13.5" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-7-inside-7_8252_218989)"/>
+<mask id="path-8-inside-8_8252_218989" fill="white">
+<rect x="7.25" y="13.5" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="7.25" y="13.5" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-8-inside-8_8252_218989)"/>
+<mask id="path-9-inside-9_8252_218989" fill="white">
+<rect x="13.5" y="13.5" width="5.5" height="5.5" rx="0.94"/>
+</mask>
+<rect x="13.5" y="13.5" width="5.5" height="5.5" rx="0.94" stroke="#162050" stroke-width="2" mask="url(#path-9-inside-9_8252_218989)"/>
+</svg>

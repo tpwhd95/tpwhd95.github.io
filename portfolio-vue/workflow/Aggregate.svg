@@ -1,0 +1,14 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="2.63634" y="2.63634" width="11.4541" height="11.4541" rx="5.72705" stroke="#687EFF" stroke-width="1.27268"/>
+<rect x="7.72949" y="3.90869" width="1.27268" height="8.90874" rx="0.636339" fill="#687EFF"/>
+<rect x="12.8213" y="7.72559" width="1.27268" height="8.90874" rx="0.636339" transform="rotate(90 12.8213 7.72559)" fill="#687EFF"/>
+<rect x="2.63634" y="17.9093" width="11.4541" height="11.4541" rx="5.72705" stroke="#687EFF" stroke-width="1.27268"/>
+<rect x="12.8184" y="22.999" width="1.27268" height="8.90874" rx="0.636339" transform="rotate(90 12.8184 22.999)" fill="#687EFF"/>
+<rect x="17.9098" y="2.63634" width="11.4541" height="11.4541" rx="5.72705" stroke="#687EFF" stroke-width="1.27268"/>
+<rect x="26.334" y="4.76562" width="1.27268" height="8.90874" rx="0.636339" transform="rotate(45 26.334 4.76562)" fill="#687EFF"/>
+<circle cx="21.4073" cy="6.13723" r="0.954508" stroke="#687EFF" stroke-width="1.27268"/>
+<circle cx="25.8604" cy="10.5904" r="0.954508" stroke="#687EFF" stroke-width="1.27268"/>
+<rect x="17.9098" y="17.9098" width="11.4541" height="11.4541" rx="5.72705" stroke="#687EFF" stroke-width="1.27268"/>
+<rect x="20.1396" y="21.0381" width="1.27268" height="8.90874" rx="0.636339" transform="rotate(-45 20.1396 21.0381)" fill="#687EFF"/>
+<rect x="26.4385" y="20.1387" width="1.27268" height="8.90874" rx="0.636339" transform="rotate(45 26.4385 20.1387)" fill="#687EFF"/>
+</svg>

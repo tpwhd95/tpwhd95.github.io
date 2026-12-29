@@ -1,0 +1,17 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+  @media (prefers-color-scheme: dark) {
+    [fill="#162050"] { fill: #dedede; }
+    [stroke="#162050"] { stroke: #dedede; }
+  }
+</style>
+<g clip-path="url(#clip0_11079_83330)">
+<path d="M7.5 2L9.13342 5.86658L13 7.5L9.13342 9.13342L7.5 13L5.86658 9.13342L2 7.5L5.86658 5.86658L7.5 2Z" fill="#162050" stroke="#162050"/>
+<path d="M14.5 11L15.5394 13.4606L18 14.5L15.5394 15.5394L14.5 18L13.4606 15.5394L11 14.5L13.4606 13.4606L14.5 11Z" fill="#687EFF" stroke="#687EFF"/>
+</g>
+<defs>
+<clipPath id="clip0_11079_83330">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>
